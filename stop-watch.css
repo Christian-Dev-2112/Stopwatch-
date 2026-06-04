@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+#container {
+    width: 200px;
+    height: 70px;
+    background-color: gray;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    border: 3px solid rgb(70, 64, 64);
+    border-radius: 30px;
+}
+
+#display {
+    font-family: monospace;
+    font-size: 30px;
+}
+
+#control button {
+     color: white;
+    padding: 5px;
+    cursor: pointer;
+    border-radius: 30px;
+    border: none;
+}
+
+#startbtn {
+    background: hsl(120, 94%, 69%);
+    transition: .3s;
+}
+
+#startbtn:hover {
+    background: hsl(120, 31%, 50%);
+}
+
+#stopbtn {
+    background: red;
+    transition: .3s;
+}
+
+#stopbtn:hover {
+    background: oklch(51.296% 0.1265 22.57);
+}
+
+#resetbtn {
+    background: blue;
+    transition: .3s;
+}
+
+#resetbtn:hover {
+    background: rgb(72, 72, 185);
+}
